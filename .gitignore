@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local data store (file adapter)
+/.data
+
+# render scratch
+/scripts/render/labels
+/scripts/render/__pycache__
+!.env.example
